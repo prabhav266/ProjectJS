@@ -1,0 +1,9 @@
+smooth scrolling [O]
+    attach loco scroll css [O]
+    attach locomotive scroll min [O]
+    code from loco github for js [O]
+
+gsap
+    attach gsap [O]
+    
+scrolltrigger
